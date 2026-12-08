@@ -153,5 +153,5 @@ export {
     launchSync,
     everyDay5h,
     everyDay23h59,
-    everyMinut
+    everyMinute
 }

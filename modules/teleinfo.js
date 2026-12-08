@@ -69,7 +69,6 @@ function resume() {
         "power": compteurProd.SINSTI * 1,
         "indexConso": compteurProd.EASF01 * 1,
         "Urms": compteurProd.URMS1,
-        "Umoy": compteurProd.Umoy,
         "powerMax": maxProdWatt,
         "powerMaxDate": maxProdDate,
         "message": compteurProd.MSG1,

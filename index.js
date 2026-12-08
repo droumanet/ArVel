@@ -15,7 +15,7 @@
 // Import from official frameworks
 import express from 'express'
 import cors from 'cors'
-import http from 'http'
+import http from 'node:http'
 
 // Import from self frameworks
 import appProfile from './config/appProfile.json' with {type: "json"}

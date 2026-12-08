@@ -33,7 +33,7 @@ import EventEmitter from 'events';
 import { VMBmodule, VMBsubmodule } from '../models/velbuslib_class.mjs';
 import * as VMB from './velbuslib_constant.js'
 import { FrameModuleScan, FrameRequestName, FrameTransmitTime, FrameRequestTime, FrameSendButton, CheckSum, FrameRequestMemoryByte } from './velbuslib_generic.mjs';
-import { BlindMove, BlindStop, FrameHello } from './velbuslib_blind.mjs'
+import { BlindMove, BlindStop } from './velbuslib_blind.mjs'
 import { RelaySet, RelayTimer, RelayBlink } from './velbuslib_relay.mjs';
 import { FrameRequestTemp } from './velbuslib_temp.mjs';
 import { FrameRequestCounter } from './velbuslib_input.mjs';

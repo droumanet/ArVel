@@ -5,10 +5,14 @@
 */
 
 import * as express from 'express'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import * as CtrlModules from '../controllers/CtrlModules.mjs'
 import * as CtrlRelay from '../controllers/CtrlRelay.mjs'
 import * as CtrlBlind from '../controllers/CtrlBlind.mjs'
 import * as CtrlDimmer from '../controllers/CtrlDimmer.mjs'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 const Router = express.Router()
 Router.use(express.static('public'))
@@ -30,7 +34,7 @@ Router.post('/dimmer/:key', CtrlDimmer.setDimmerStatus)
 
 // TODO remove later (this is static file to check API url)
 Router.get('/index_listes.html', (req, res) => {
-  res.sendFile(path.join(process.cwd(), 'index_listes.html'));
+  res.sendFile(path.join(__dirname, '..', 'index_listes.html'));
 });
 
 // default routes
