@@ -1,5 +1,5 @@
-import fs from 'fs'
-import path from 'path'
+import fs from 'node:fs'
+import path from 'node:path'
 import { getSunHour } from '../utils.js'
 
 /*
@@ -27,7 +27,7 @@ export function parseScheduleFile(filePath) {
             const action = parts[2].toLowerCase()
             
             // case where time (ex: 08:33) isn't a time but key word 'sunset' or 'sunrise' or 'sunset+30'
-            if (time.startsWith('sunset') || time.startsWith('sunrise')) {
+            if (time.startsWith('sunset') || time.startsWith('sunrise') || time.startsWith('dusk')) {
                 let offset = 0
                 if (time.includes('+')) {
                     offset = parseInt(time.split('+')[1], 10)
@@ -38,6 +38,8 @@ export function parseScheduleFile(filePath) {
                 let adjustedTime
                 if (time.startsWith('sunset')) {
                     adjustedTime = getSunHour('sunset', offset)
+                } else if (time.startsWith('dusk')) {
+                    adjustedTime = getSunHour('dusk', offset)
                 } else if (time.startsWith('sunrise')) {
                     adjustedTime = getSunHour('sunrise', offset)
                 }
