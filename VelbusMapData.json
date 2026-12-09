@@ -1612,12 +1612,9 @@
         ],
         "status": {
           "current": "on",
-          "since": 1754884801182,
-          "since": 1754884801182,
-          "previousState": "off",
-          "previousStateDuration": 25199981
-          "previousStateDuration": 25199981
-        },
+          
+          "previousState": "off"
+},
         "room": "",
         "zone": []
       }
@@ -1636,12 +1633,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754862982524,
-          "since": 1754862982524,
-          "previousState": "on",
-          "previousStateDuration": 7793825
-          "previousStateDuration": 7793825
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -1942,12 +1936,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754907774751,
-          "since": 1754907774751,
-          "previousState": "on",
-          "previousStateDuration": 301
-          "previousStateDuration": 301
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2032,12 +2023,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754918531716,
-          "since": 1754918531716,
-          "previousState": "on",
-          "previousStateDuration": 209
-          "previousStateDuration": 209
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2122,12 +2110,9 @@
         ],
         "status": {
           "current": "on",
-          "since": 1754862982554,
-          "since": 1754862982554,
-          "previousState": "on",
-          "previousStateDuration": 7793826
-          "previousStateDuration": 7793826
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2146,12 +2131,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754852594953,
-          "since": 1754852594953,
-          "previousState": "on",
-          "previousStateDuration": 22563
-          "previousStateDuration": 22563
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2170,12 +2152,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754901224249,
-          "since": 1754901224249,
-          "previousState": "on",
-          "previousStateDuration": 2216
-          "previousStateDuration": 2216
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2238,12 +2217,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754897093036,
-          "since": 1754897093036,
-          "previousState": "on",
-          "previousStateDuration": 253247
-          "previousStateDuration": 253247
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2262,12 +2238,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754852595053,
-          "since": 1754852595053,
-          "previousState": "on",
-          "previousStateDuration": 22539
-          "previousStateDuration": 22539
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -2599,10 +2572,8 @@
           "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 17,
-          "currentClosedPosition": 100
-          "currentClosedPosition": 100
-        },
+          "realTime": 17
+},
         "room": "",
         "zone": []
       }
@@ -3025,12 +2996,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754872876760,
-          "since": 1754872876760,
-          "previousState": "on",
-          "previousStateDuration": 66522
-          "previousStateDuration": 66522
-        },
+          
+          "previousState": "on"
+},
         "room": "",
         "zone": []
       }
@@ -3112,10 +3080,8 @@
           "previousClosedPosition": 47,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 25,
-          "currentClosedPosition": 100
-          "currentClosedPosition": 100
-        },
+          "realTime": 25
+},
         "room": "",
         "zone": []
       }
@@ -3144,10 +3110,8 @@
           "previousEventTime": 1754897281250,
           "previousClosedPosition": 100,
           "current": "stop",
-          "currentNum": 0,
-          "currentClosedPosition": 58
-          "currentClosedPosition": 58
-        },
+          "currentNum": 0
+},
         "room": "",
         "zone": []
       }
@@ -3520,10 +3484,8 @@
           "previousEventTime": 1754915283164,
           "previousClosedPosition": 4,
           "current": "stop",
-          "currentNum": 0,
-          "currentClosedPosition": 22
-          "currentClosedPosition": 22
-        },
+          "currentNum": 0
+},
         "room": "",
         "zone": []
       }
@@ -3548,10 +3510,8 @@
           "previousClosedPosition": 71,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 17,
-          "currentClosedPosition": 100
-          "currentClosedPosition": 100
-        },
+          "realTime": 17
+},
         "room": "",
         "zone": []
       }
@@ -3576,10 +3536,8 @@
           "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 18,
-          "currentClosedPosition": 100
-          "currentClosedPosition": 100
-        },
+          "realTime": 18
+},
         "room": "",
         "zone": []
       }

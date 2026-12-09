@@ -10,7 +10,6 @@ import { dirname } from 'path'
 import { fileURLToPath } from 'url'
 
 import { VMBmodule, VMBsubmodule } from './models/velbuslib_class.mjs'
-import { writePowerByDay, writeEnergy } from './controllers/CtrlDatabase.mjs'
 import * as TeleInfo from './modules/teleinfo.js'
 import * as VMC from './modules/VMC.js'
 import { parseScheduleFile, getActionsToExecute } from './modules/command_Parser.mjs'
@@ -40,34 +39,12 @@ const everyDay23h59 = schedule.scheduleJob('50 59 23 */1 * *', () => {
     console.log("⏰ ARVEL CRON Midnight : ", d.toISOString())
     // Record index and some jobs to clear old values
 
-    // read values lists and send to SQL
     try {
         let tableCompteur = TeleInfo.resume()
         velbuslib.setSubModuleList("300-1", tableCompteur[0])
         velbuslib.setSubModuleList("300-2", tableCompteur[1])
     } catch (error) {
         console.log("Arvel - ❌ Not able to see TeleInfo", error)
-    }
-
-    if (velbuslib.getSubModuleList('300-1') != undefined) {
-        let date = new Date();
-        date = TimeStamp2Date(date)
-
-        // date, indexHP, indexHC, indexProd, powerProdmax, powerConsoMax, powerProdConso
-
-        let powerTbl = [date,
-            velbuslib.getSubModuleList('300-1').status.index + "",
-            velbuslib.getSubModuleList('300-1').status.indexHC + "",
-            velbuslib.getSubModuleList('300-2').status.index + "",
-            velbuslib.getSubModuleList('300-2').status.powerMax + "",
-            velbuslib.getSubModuleList('300-1').status.powerMax + "",
-            velbuslib.getSubModuleList('300-2').status.indexConso + ""
-        ]
-        try {
-            writePowerByDay(powerTbl)
-        } catch (error) {
-            console.log("Arvel - ❌ Error with database!", error)
-        }
     }
 })
 
@@ -96,8 +73,6 @@ const everyMinute = schedule.scheduleJob('*/1 * * * *', () => {
     // Scan all module and search for a function
      if (velbuslib.subModulesList.size > 0) {
         console.log("THERE ARE ",velbuslib.subModulesList.size," MODULES")
-        let lastSubModuleTime
-        let eventDate=""
         velbuslib.subModulesList.forEach((SubModTmp, k) => {
             try {
                 // Search for Velbus module able to manage energy counting

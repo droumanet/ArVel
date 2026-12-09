@@ -32,12 +32,8 @@
     "test": "jest"
   },
   "author": "prRoumanet",
-<<<<<<< HEAD
-  "license": "ISC"
-=======
   "license": "ISC",
   "devDependencies": {
     "vitest": "^4.1.12"
   }
->>>>>>> d87b57c (Corrections réelles (pb Opencode))
 }

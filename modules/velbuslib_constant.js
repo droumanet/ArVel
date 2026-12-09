@@ -185,7 +185,7 @@ const getCatFromCode = (code) => {
 // send back description module from code or name module
 const getDesc = (element) => {
 	// if string then search by name...
-	if (typeOf(element) == string) {
+	if (typeOf(element) === string) {
 		for (let item of moduleTypes) {
 			if (item.name == element) return item.desc
 		}

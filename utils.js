@@ -1,4 +1,4 @@
-import SunCalc from 'suncalc'
+import * as SunCalc from 'suncalc'
 import appProfile from './config/appProfile.json' with {type: "json"}
 
 /**
