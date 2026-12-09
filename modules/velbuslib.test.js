@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import * as VMB from './velbuslib_constant.js';
 import { CheckSum, FrameModuleScan, FrameRequestName, FrameTransmitTime, FrameRequestTime, FrameSendButton } from './velbuslib_generic.mjs';
 import { RelaySet, RelayTimer, RelayBlink } from './velbuslib_relay.mjs';
-import { BlindMove, BlindStop, FrameHello } from './velbuslib_blind.mjs';
+import { BlindMove, BlindStop } from './velbuslib_blind.mjs';
 import { FrameRequestTemp } from './velbuslib_temp.mjs';
 import { FrameRequestCounter } from './velbuslib_input.mjs';
 import { VMBmodule, VMBsubmodule } from '../models/velbuslib_class.mjs';
@@ -289,16 +289,6 @@ describe('velbuslib_blind.mjs', () => {
             const frame = BlindStop(128, 0b0011, false);
             expect(frame).toBeInstanceOf(Uint8Array);
             expect(frame.length).toBe(8);
-        });
-    });
-
-    describe('FrameHello', () => {
-        it('should return the length of the name', () => {
-            expect(FrameHello('World')).toBe(5);
-        });
-
-        it('should return 0 for empty string', () => {
-            expect(FrameHello('')).toBe(0);
         });
     });
 });

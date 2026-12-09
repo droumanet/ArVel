@@ -58,5 +58,9 @@ function BlindStop(adr, part, vmb2bl=true) {
 
 export {
     BlindMove,
+<<<<<<< HEAD
     BlindStop
+=======
+    BlindStop,
+>>>>>>> d87b57c (Corrections réelles (pb Opencode))
 }
