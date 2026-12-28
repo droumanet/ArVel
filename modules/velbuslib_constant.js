@@ -146,13 +146,13 @@ const getCodeFromName = (name) => {
 };
 
 /**
- * send back code module from name module
+ * send back power consumption (mA) from type of module
  * @param {Byte} type 
  * @returns {number} power of this type of module
  */
 const getPowerFromType = (type) => {
 	for (let item of moduleTypes) {
-		if (item.type == type) return Number(item.power[0]);
+		if (item.code == type) return Number(item.power[0]);
 	}
 	return 0x00;
 };

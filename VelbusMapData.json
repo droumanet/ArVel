@@ -1523,10 +1523,10 @@
           "relay"
         ],
         "status": {
-          "current": "off",
-          "since": 1754864456730,
-          "previousState": "on",
-          "previousStateDuration": 8399970
+          "current": "on",
+          "since": 1796850059959,
+          "previousState": "off",
+          "previousStateDuration": 41985603229
         },
         "room": "",
         "zone": []
@@ -1590,9 +1590,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754915188302,
+          "since": 1796847207541,
           "previousState": "on",
-          "previousStateDuration": 6266115
+          "previousStateDuration": 7171471
         },
         "room": "",
         "zone": []
@@ -1612,9 +1612,8 @@
         ],
         "status": {
           "current": "on",
-          
           "previousState": "off"
-},
+        },
         "room": "",
         "zone": []
       }
@@ -1633,9 +1632,10 @@
         ],
         "status": {
           "current": "off",
-          
-          "previousState": "on"
-},
+          "since": 1796856250940,
+          "previousState": "on",
+          "previousStateDuration": 13978849
+        },
         "room": "",
         "zone": []
       }
@@ -1692,7 +1692,6 @@
         "id": "4-1",
         "hexId": "04-1",
         "name": "(libre)",
-        "name": "(libre)",
         "type": 8,
         "cat": [
           "relay"
@@ -1713,7 +1712,6 @@
         "part": 2,
         "id": "4-2",
         "hexId": "04-2",
-        "name": "(libre)",
         "name": "(libre)",
         "type": 8,
         "cat": [
@@ -1788,10 +1786,11 @@
           "input"
         ],
         "status": {
-          "current": 767.6,
-          "index": 25854.53,
-          "power": 767.6,
-          "timestamp": 1754920336126
+          "unit": 3,
+          "current": 78.28,
+          "index": 28430.925,
+          "power": 78.28,
+          "timestamp": 1796857386185
         },
         "room": "",
         "zone": []
@@ -1813,10 +1812,10 @@
         ],
         "status": {
           "unit": 3,
-          "current": 0,
-          "index": 3553.645,
-          "power": 0,
-          "timestamp": 1754920336135
+          "current": 153.06,
+          "index": 3904.266,
+          "power": 153.06,
+          "timestamp": 1796857386193
         },
         "room": "",
         "zone": []
@@ -1839,9 +1838,9 @@
         "status": {
           "unit": 3,
           "current": 0,
-          "index": 12657.986,
+          "index": 17069.356,
           "power": 0,
-          "timestamp": 1754920336144
+          "timestamp": 1796857386203
         },
         "room": "",
         "zone": []
@@ -1862,10 +1861,11 @@
           "input"
         ],
         "status": {
+          "unit": 3,
           "current": 0,
-          "index": 0,
+          "index": 499,
           "power": 0,
-          "timestamp": 1754920336154
+          "timestamp": 1796857386212
         },
         "room": "",
         "zone": []
@@ -1936,9 +1936,8 @@
         ],
         "status": {
           "current": "off",
-          
           "previousState": "on"
-},
+        },
         "room": "",
         "zone": []
       }
@@ -1957,9 +1956,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754597613258,
+          "since": 1796839706599,
           "previousState": "on",
-          "previousStateDuration": 418400
+          "previousStateDuration": 108897
         },
         "room": "",
         "zone": []
@@ -2023,9 +2022,10 @@
         ],
         "status": {
           "current": "off",
-          
-          "previousState": "on"
-},
+          "since": 1796839709730,
+          "previousState": "on",
+          "previousStateDuration": 380
+        },
         "room": "",
         "zone": []
       }
@@ -2110,9 +2110,10 @@
         ],
         "status": {
           "current": "on",
-          
-          "previousState": "on"
-},
+          "since": 1796856250969,
+          "previousState": "on",
+          "previousStateDuration": 13978849
+        },
         "room": "",
         "zone": []
       }
@@ -2131,9 +2132,8 @@
         ],
         "status": {
           "current": "off",
-          
           "previousState": "on"
-},
+        },
         "room": "",
         "zone": []
       }
@@ -2152,9 +2152,10 @@
         ],
         "status": {
           "current": "off",
-          
-          "previousState": "on"
-},
+          "since": 1796843680382,
+          "previousState": "on",
+          "previousStateDuration": 156367
+        },
         "room": "",
         "zone": []
       }
@@ -2195,9 +2196,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754918668349,
+          "since": 1796841678019,
           "previousState": "on",
-          "previousStateDuration": 26643
+          "previousStateDuration": 23891
         },
         "room": "",
         "zone": []
@@ -2217,9 +2218,8 @@
         ],
         "status": {
           "current": "off",
-          
           "previousState": "on"
-},
+        },
         "room": "",
         "zone": []
       }
@@ -2238,9 +2238,8 @@
         ],
         "status": {
           "current": "off",
-          
           "previousState": "on"
-},
+        },
         "room": "",
         "zone": []
       }
@@ -2259,9 +2258,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754901231773,
+          "since": 1796843679962,
           "previousState": "on",
-          "previousStateDuration": 2070
+          "previousStateDuration": 155982
         },
         "room": "",
         "zone": []
@@ -2281,13 +2280,15 @@
         ],
         "status": {
           "current": 0,
-          "since": 1754864775816,
+          "since": 1796857062866,
           "mode": 4,
-          "config": 129,
+          "config": 228,
           "configTable": [
+            "Zero crossing error",
+            "Too inductive load",
             "50 Hz",
             "for Ferro transformer",
-            1
+            4
           ],
           "delayTime": 0
         },
@@ -2309,7 +2310,7 @@
         ],
         "status": {
           "current": 0,
-          "since": 1754864827900,
+          "since": 1796857012387,
           "mode": 4,
           "config": 129,
           "configTable": [
@@ -2337,9 +2338,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754918668374,
-          "previousState": "off",
-          "previousStateDuration": 26644
+          "since": 1796841678042,
+          "previousState": "on",
+          "previousStateDuration": 4488
         },
         "room": "",
         "zone": []
@@ -2359,9 +2360,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754863416572,
+          "since": 1796856983732,
           "previousState": "on",
-          "previousStateDuration": 343642
+          "previousStateDuration": 506165
         },
         "room": "",
         "zone": []
@@ -2403,9 +2404,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754915187018,
+          "since": 1796849350305,
           "previousState": "on",
-          "previousStateDuration": 379
+          "previousStateDuration": 564287
         },
         "room": "",
         "zone": []
@@ -2425,19 +2426,7 @@
         ],
         "status": {
           "current": 0,
-          "since": 1754862984600,
-          "mode": 3,
-          "config": 137,
-          "configTable": [
-            "50 Hz",
-            "for Electronic transformer",
-            1
-          ],
-          "delayTime": 0
-        },
-        "status": {
-          "current": 0,
-          "since": 1754862984600,
+          "since": 1796856479489,
           "mode": 3,
           "config": 137,
           "configTable": [
@@ -2532,21 +2521,20 @@
         "id": "33-1",
         "hexId": "21-1",
         "name": "V-Baie SaM",
-        "name": "V-Baie SaM",
         "type": 9,
         "cat": [
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754915288413,
+          "currentEventTime": 1796848672705,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754915283131,
-          "previousClosedPosition": 0,
+          "previousEventTime": 1796848641831,
+          "previousClosedPosition": 31,
           "current": "stop",
           "currentNum": 0,
           "realTime": 20,
-          "currentClosedPosition": 26
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2565,15 +2553,16 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754912715053,
+          "currentEventTime": 1796833911290,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754912700130,
+          "previousEventTime": 1796833880246,
           "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 17
-},
+          "realTime": 17,
+          "currentClosedPosition": 100
+        },
         "room": "",
         "zone": []
       }
@@ -2591,15 +2580,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754907840580,
+          "currentEventTime": 1796833914123,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754907825550,
-          "previousClosedPosition": 0,
+          "previousEventTime": 1796833880995,
+          "previousClosedPosition": 88,
           "current": "stop",
           "currentNum": 0,
           "realTime": 17,
-          "currentClosedPosition": 88
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2618,15 +2607,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754915322601,
-          "previousState": "up",
-          "previousStateNum": 1,
-          "previousEventTime": 1754915316640,
-          "previousClosedPosition": 53,
+          "currentEventTime": 1796833914182,
+          "previousState": "down",
+          "previousStateNum": -1,
+          "previousEventTime": 1796833881054,
+          "previousClosedPosition": 29,
           "current": "stop",
           "currentNum": 0,
           "realTime": 25,
-          "currentClosedPosition": 29
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2645,15 +2634,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754915298402,
+          "currentEventTime": 1796833914697,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754915285356,
-          "previousClosedPosition": 0,
+          "previousEventTime": 1796833881568,
+          "previousClosedPosition": 77,
           "current": "stop",
           "currentNum": 0,
           "realTime": 17,
-          "currentClosedPosition": 77
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2672,15 +2661,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754912712150,
+          "currentEventTime": 1796833914785,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754912700196,
-          "previousClosedPosition": 0,
+          "previousEventTime": 1796833881620,
+          "previousClosedPosition": 85,
           "current": "stop",
           "currentNum": 0,
           "realTime": 14,
-          "currentClosedPosition": 85
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2699,15 +2688,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754904621004,
-          "previousState": "up",
-          "previousStateNum": 1,
-          "previousEventTime": 1754904600118,
-          "previousClosedPosition": 100,
+          "currentEventTime": 1796833911130,
+          "previousState": "down",
+          "previousStateNum": -1,
+          "previousEventTime": 1796833882157,
+          "previousClosedPosition": 0,
           "current": "stop",
           "currentNum": 0,
           "realTime": 25,
-          "currentClosedPosition": 16
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2726,15 +2715,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754896629662,
+          "currentEventTime": 1796856608361,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754896627334,
-          "previousClosedPosition": 50,
+          "previousEventTime": 1796856578222,
+          "previousClosedPosition": 35,
           "current": "stop",
           "currentNum": 0,
           "realTime": 14,
-          "currentClosedPosition": 67
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -2776,9 +2765,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754597613290,
+          "since": 1796839706623,
           "previousState": "on",
-          "previousStateDuration": 418405
+          "previousStateDuration": 108896
         },
         "room": "",
         "zone": []
@@ -2996,9 +2985,8 @@
         ],
         "status": {
           "current": "off",
-          
           "previousState": "on"
-},
+        },
         "room": "",
         "zone": []
       }
@@ -3016,20 +3004,8 @@
           "dimmer"
         ],
         "status": {
-          "current": 100,
-          "since": 1754872670523,
-          "mode": 3,
-          "config": 129,
-          "configTable": [
-            "50 Hz",
-            "for Ferro transformer",
-            1
-          ],
-          "delayTime": 0
-        },
-        "status": {
-          "current": 100,
-          "since": 1754872670523,
+          "current": 0,
+          "since": 1796830096431,
           "mode": 3,
           "config": 129,
           "configTable": [
@@ -3073,15 +3049,16 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754909649591,
+          "currentEventTime": 1796833911435,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754909618671,
-          "previousClosedPosition": 47,
+          "previousEventTime": 1796833882802,
+          "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 25
-},
+          "realTime": 25,
+          "currentClosedPosition": 100
+        },
         "room": "",
         "zone": []
       }
@@ -3104,14 +3081,9 @@
           "previousStateNum": 1,
           "previousEventTime": 1754897281250,
           "previousClosedPosition": 100,
-          "currentEventTime": 1754897306182,
-          "previousState": "up",
-          "previousStateNum": 1,
-          "previousEventTime": 1754897281250,
-          "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0
-},
+        },
         "room": "",
         "zone": []
       }
@@ -3130,9 +3102,9 @@
         ],
         "status": {
           "current": "on",
-          "since": 1776108934499,
+          "since": 1796854502821,
           "previousState": "off",
-          "previousStateDuration": 21333643498
+          "previousStateDuration": 5100513
         },
         "room": "",
         "zone": []
@@ -3152,9 +3124,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754845519745,
+          "since": 1796839519533,
           "previousState": "on",
-          "previousStateDuration": 179604
+          "previousStateDuration": 179440
         },
         "room": "",
         "zone": []
@@ -3306,9 +3278,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754915442281,
+          "since": 1796856697162,
           "previousState": "on",
-          "previousStateDuration": 119209
+          "previousStateDuration": 119259
         },
         "room": "",
         "zone": []
@@ -3350,9 +3322,9 @@
         ],
         "status": {
           "current": "off",
-          "since": 1754597613316,
+          "since": 1796839706650,
           "previousState": "off",
-          "previousStateDuration": 418404
+          "previousStateDuration": 108896
         },
         "room": "",
         "zone": []
@@ -3388,17 +3360,16 @@
         "id": "53-1",
         "hexId": "35-1",
         "name": "V-Velux Grenier",
-        "name": "V-Velux Grenier",
         "type": 9,
         "cat": [
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754853234268,
+          "currentEventTime": 1796833916813,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754853205040,
-          "previousClosedPosition": 65,
+          "previousEventTime": 1796833884028,
+          "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
           "realTime": 31,
@@ -3416,21 +3387,20 @@
         "id": "53-2",
         "hexId": "35-2",
         "name": "V-Velux Puit",
-        "name": "V-Velux Puit",
         "type": 9,
         "cat": [
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754896679195,
-          "previousState": "up",
-          "previousStateNum": 1,
-          "previousEventTime": 1754896674306,
-          "previousClosedPosition": 100,
+          "currentEventTime": 1796833918687,
+          "previousState": "down",
+          "previousStateNum": -1,
+          "previousEventTime": 1796833886645,
+          "previousClosedPosition": 84,
           "current": "stop",
           "currentNum": 0,
           "realTime": 31,
-          "currentClosedPosition": 84
+          "currentClosedPosition": 100
         },
         "room": "",
         "zone": []
@@ -3475,17 +3445,15 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754915288488,
-          "currentEventTime": 1754915288488,
-          "previousState": "down",
-          "previousStateNum": -1,
-          "previousEventTime": 1754915283164,
-          "previousClosedPosition": 4,
-          "previousEventTime": 1754915283164,
-          "previousClosedPosition": 4,
+          "currentEventTime": 1796848672732,
+          "previousState": "up",
+          "previousStateNum": 1,
+          "previousEventTime": 1796848641864,
+          "previousClosedPosition": 100,
           "current": "stop",
-          "currentNum": 0
-},
+          "currentNum": 0,
+          "currentClosedPosition": 0
+        },
         "room": "",
         "zone": []
       }
@@ -3503,15 +3471,16 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754907922347,
+          "currentEventTime": 1796833912797,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754907891333,
-          "previousClosedPosition": 71,
+          "previousEventTime": 1796833887317,
+          "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 17
-},
+          "realTime": 17,
+          "currentClosedPosition": 100
+        },
         "room": "",
         "zone": []
       }
@@ -3529,15 +3498,16 @@
           "blind"
         ],
         "status": {
-          "currentEventTime": 1754912715168,
+          "currentEventTime": 1796833922264,
           "previousState": "down",
           "previousStateNum": -1,
-          "previousEventTime": 1754912700281,
+          "previousEventTime": 1796833887777,
           "previousClosedPosition": 100,
           "current": "stop",
           "currentNum": 0,
-          "realTime": 18
-},
+          "realTime": 18,
+          "currentClosedPosition": 100
+        },
         "room": "",
         "zone": []
       }
@@ -3577,10 +3547,10 @@
           "relay"
         ],
         "status": {
-          "current": "off",
-          "since": 1754918361852,
+          "current": "on",
+          "since": 1796856983795,
           "previousState": "on",
-          "previousStateDuration": 896888
+          "previousStateDuration": 355940
         },
         "room": "",
         "zone": []
@@ -3753,10 +3723,11 @@
           "input"
         ],
         "status": {
-          "current": 387.6,
-          "index": 1992.915,
-          "power": 387.6,
-          "timestamp": 1754920340642
+          "unit": 3,
+          "current": 0,
+          "index": 2536.683,
+          "power": 0,
+          "timestamp": 1796857380290
         },
         "room": "",
         "zone": []
@@ -3777,10 +3748,11 @@
           "input"
         ],
         "status": {
-          "current": 123.4,
-          "index": 4917.132,
-          "power": 123.4,
-          "timestamp": 1754920340652
+          "unit": 3,
+          "current": 73.39,
+          "index": 6034.75,
+          "power": 73.39,
+          "timestamp": 1796857380350
         },
         "room": "",
         "zone": []
@@ -3892,10 +3864,10 @@
           "relay"
         ],
         "status": {
-          "current": "on",
-          "since": 1754913657117,
+          "current": "off",
+          "since": 1796850091797,
           "previousState": "on",
-          "previousStateDuration": 7200185
+          "previousStateDuration": 7171560
         },
         "room": "",
         "zone": []
@@ -3980,10 +3952,10 @@
           "temp"
         ],
         "status": {
-          "current": 26.4,
-          "min": 23.6,
-          "max": 27.4,
-          "timestamp": 1754920322055
+          "current": 19.6,
+          "min": 15.4,
+          "max": 24,
+          "timestamp": 1796857380536
         },
         "room": "",
         "zone": []
@@ -4002,10 +3974,10 @@
           "temp"
         ],
         "status": {
-          "current": 26.6,
-          "min": 23.3,
-          "max": 27.4,
-          "timestamp": 1754920322296
+          "current": 20.6,
+          "min": 18.5,
+          "max": 24.4,
+          "timestamp": 1796857380596
         },
         "room": "",
         "zone": []
@@ -4024,10 +3996,10 @@
           "temp"
         ],
         "status": {
-          "current": 27,
-          "min": 23.6,
-          "max": 28.1,
-          "timestamp": 1754920322116
+          "current": 20,
+          "min": 17.2,
+          "max": 23.6,
+          "timestamp": 1796857380656
         },
         "room": "",
         "zone": []
@@ -4046,10 +4018,10 @@
           "temp"
         ],
         "status": {
-          "current": 30.4,
-          "min": 24.9,
-          "max": 30.6,
-          "timestamp": 1754920322176
+          "current": 13.7,
+          "min": 13.4,
+          "max": 33.4,
+          "timestamp": 1796857380716
         },
         "room": "",
         "zone": []
@@ -4068,10 +4040,10 @@
           "temp"
         ],
         "status": {
-          "current": 35.5,
-          "min": 30.4,
-          "max": 36.5,
-          "timestamp": 1754920321874
+          "current": 10.9,
+          "min": 9.6,
+          "max": 32.6,
+          "timestamp": 1796857380776
         },
         "room": "",
         "zone": []
@@ -4090,10 +4062,10 @@
           "temp"
         ],
         "status": {
-          "current": 23,
-          "min": 21.6,
-          "max": 24,
-          "timestamp": 1754920322357
+          "current": 18.9,
+          "min": 15.9,
+          "max": 19.9,
+          "timestamp": 1796857380837
         },
         "room": "",
         "zone": []
@@ -4112,10 +4084,10 @@
           "temp"
         ],
         "status": {
-          "current": 25.7,
-          "min": 22.9,
-          "max": 27.4,
-          "timestamp": 1754920322236
+          "current": 17.4,
+          "min": 13.1,
+          "max": 30.6,
+          "timestamp": 1796857380897
         },
         "room": "",
         "zone": []
@@ -4134,10 +4106,10 @@
           "temp"
         ],
         "status": {
-          "current": 25.7,
-          "min": 23.1,
-          "max": 27.6,
-          "timestamp": 1754920321814
+          "current": 18.2,
+          "min": 15.3,
+          "max": 30.1,
+          "timestamp": 1796857380957
         },
         "room": "",
         "zone": []
@@ -4156,10 +4128,10 @@
           "temp"
         ],
         "status": {
-          "current": 25.6,
-          "min": 23.5,
-          "max": 27.3,
-          "timestamp": 1754920321996
+          "current": 17.9,
+          "min": 16.4,
+          "max": 28.1,
+          "timestamp": 1796857381017
         },
         "room": "",
         "zone": []
@@ -4178,10 +4150,10 @@
           "temp"
         ],
         "status": {
-          "current": 26,
-          "min": 24,
-          "max": 28.4,
-          "timestamp": 1754920321936
+          "current": 19.7,
+          "min": 18.1,
+          "max": 30.4,
+          "timestamp": 1796857381077
         },
         "room": "",
         "zone": []
@@ -4200,10 +4172,10 @@
           "temp"
         ],
         "status": {
-          "current": 26.3,
-          "min": 23.6,
-          "max": 27.4,
-          "timestamp": 1754920322422
+          "current": 23.4,
+          "min": 18.9,
+          "max": 28.4,
+          "timestamp": 1796857381138
         },
         "room": "",
         "zone": []
@@ -7719,16 +7691,17 @@
           "electricity"
         ],
         "status": {
-          "index": 88453323,
-          "power": 1962,
+          "index": 105160375,
+          "power": 1499,
           "indexHC": 18073331,
-          "powerMax": 3561,
-          "powerMaxDate": "2025-08-11 12:47:16",
+          "powerMax": 1561,
+          "powerMaxDate": "2026-12-10 00:02:02",
           "message": "PAS DE MESSAGE",
-          "Urms": "232",
-          "Umoy": "E250811155000 230",
-          "timestamp": 1754920320025,
-          "dateRefresh": "E250811155155"
+          "Urms": "228",
+          "Umoy": "H261210000000 225",
+          "timestamp": 1796857380024,
+          "dateRefresh": "H261210000255",
+          "unit": 3
         },
         "room": "",
         "zone": []
@@ -7748,15 +7721,16 @@
           "electricity"
         ],
         "status": {
-          "index": 24083411,
-          "power": 1286,
-          "indexConso": 21341,
-          "Urms": "244",
-          "powerMax": 1414,
-          "powerMaxDate": "2025-08-11 14:07:44",
+          "index": 27089850,
+          "power": 0,
+          "indexConso": 26372,
+          "Urms": "240",
+          "powerMax": 1160,
+          "powerMaxDate": "2026-12-09 11:20:22",
           "message": "PAS DE MESSAGE",
-          "timestamp": 1754920320025,
-          "dateRefresh": "E250811155156"
+          "timestamp": 1796857380024,
+          "dateRefresh": "H261209161225",
+          "unit": 3
         },
         "room": "",
         "zone": []
@@ -7776,8 +7750,32 @@
           "vmc"
         ],
         "status": {
-          "error": "Unable to read registers",
-          "timestamp": "15:51:53"
+          "TotalRunningTime": "1185d, 11h, 29m",
+          "current": 10.6,
+          "defaultStatus": 10.6,
+          "TempAdmission": 10.6,
+          "TempInsufflation": 15,
+          "TempExtraction": 16.4,
+          "TempOut": 11,
+          "humidity": 44,
+          "bypass": 0,
+          "boost": true,
+          "fanInSpeed": 2460,
+          "fanMaxSpeed": 3360,
+          "fanInPercent": 70,
+          "fanOutSpeed": 2340,
+          "fanOutPercent": 65,
+          "power": 116,
+          "powerMax": 162,
+          "flow": 214,
+          "flowMax": 300,
+          "Alarm": 0,
+          "FilterStatus": 0,
+          "ReplaceFilterCountdown": 121,
+          "MotorUpTime": "1185d, 11h, 29m",
+          "rendement": 75.9,
+          "timestamp": "00:02:46",
+          "unit": 3
         },
         "room": "",
         "zone": []

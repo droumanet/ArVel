@@ -85,6 +85,21 @@ function resume() {
     return [cptConso, cptProd]
 }
 
+function convertToKWh (module) {
+    if (module.status) {
+        if (module.status.index !== undefined) {
+            module.status.index = (module.status.index || 0) / 1000;
+        }
+        if (module.status.indexHC !== undefined) {
+            module.status.indexHC = (module.status.indexHC || 0) / 1000;
+        }
+        if (module.status.indexConso !== undefined) {
+            module.status.indexConso = (module.status.indexConso || 0) / 1000;
+        }
+    }
+    return module;
+};
+
 // decode TeleInfo date :SAISON (E/H)+YYMMDDHHmmSS
 function decodeDate(m) {
     if (typeof m === 'string') {
@@ -145,4 +160,4 @@ TeleInfo.on('error', (message, info) => {
 
 TeleInfo.bind(port)
 
-export { resume, decodeDate, decodePower }
+export { resume, convertToKWh, decodeDate, decodePower }
