@@ -83,15 +83,10 @@ const everyMinute = schedule.scheduleJob('*/1 * * * *', () => {
                     })
 
                     if (SubModTmp.status.power != undefined && SubModTmp.status.index != undefined && SubModTmp.address<256) {
-                        console.log(`Energy data available for module ${SubModTmp.address}-${SubModTmp.part}: ${SubModTmp.name} ➡️ ${SubModTmp.status.timestamp}`)
-                        // Writing datas to database
                         lastSubModuleTime = new Date(SubModTmp.status.timestamp)
                         eventDate=TimeStamp2Date(lastSubModuleTime)
                         try {
-                            // FIXME Error when no database ❌
-
-                            //writeEnergy([SubModTmp.address, SubModTmp.part, eventDate, SubModTmp.status.index, SubModTmp.status.power])
-                            console.log(`📀 STORE IN DB:  ${SubModTmp.address}-${SubModTmp.part} \t${SubModTmp.status.power} ${SubModTmp.status.unit} \tINDEX: ${SubModTmp.status.index} \ton ${eventDate} \t [${SubModTmp.name}]`)
+                            console.log(`📀 UPDATE ENERGY:  ${SubModTmp.address}-${SubModTmp.part} \t${SubModTmp.status.power} ${SubModTmp.status.unit} \tINDEX: ${SubModTmp.status.index} \ton ${eventDate} \t [${SubModTmp.name}]`)
                         } catch (error) {
                             console.log("Arvel: Error with database", error)
                         }
@@ -102,7 +97,7 @@ const everyMinute = schedule.scheduleJob('*/1 * * * *', () => {
                     velbuslib.VMBRequestTemp(SubModTmp.address, SubModTmp.part)
                     .then((subModuleStatus) => {
                         if (subModuleStatus) {
-                            console.log(`Temp read: ${TimeStamp2Date(new Date(subModuleStatus.timestamp))} \t${SubModTmp.address}-${SubModTmp.part}: \t${subModuleStatus.current}°C [${SubModTmp.name}]`)
+                            console.log(`📀 UPDATE TEMP: ${TimeStamp2Date(new Date(subModuleStatus.timestamp))} \t${SubModTmp.address}-${SubModTmp.part}: \t${subModuleStatus.current}°C [${SubModTmp.name}]`)
                         }
                     })
                     /* TODO adapter pour temperature

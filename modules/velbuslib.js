@@ -644,7 +644,7 @@ Function that return a value are named 'VMBRequest'/Type and read a Map
 */
 function getUnit(msg) {
 	let channel = msg.RAW[5] & 0x11
-	let key = msg.RAW[2] + "-" + channel
+	let key = msg.RAW[2] + "-" + channel+1
 	let subMod = getSubModuleList(key)
 
 	// Module exist: return unit or default value (kWh)
